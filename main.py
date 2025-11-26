@@ -6,6 +6,7 @@ import requests
 from dotenv import load_dotenv
 
 from jenkins import BuildStatus, SUCCESS_STATUS, FAILURE_STATUS, UNSTABLE_STATUS, get_builds, get_build_status
+from leds import update_blinkt
 
 load_dotenv()  # reads variables from a .env file and sets them in os.environ
 
@@ -50,7 +51,7 @@ def main():
         # Update the LEDs based on build statuses
         statuses = [status_to_color(status).value for status in build_statuses]
         print("LED Statuses:", statuses)
-
+        update_blinkt(statuses)
 
         time.sleep(POLL_INTERVAL)
 
