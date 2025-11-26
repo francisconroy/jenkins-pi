@@ -1,17 +1,11 @@
-from blinkt import set_pixel, show, clear, set_brightness
+from blinkt import set_pixel, show, clear, set_brightness, NUM_PIXELS
 
-NUM_LEDS = 8  # Blinkt has 8 LEDs
+set_brightness(0.1)  # Set brightness to 10%
 
-# Status colors
-COLOR_PENDING = (0, 0, 255)  # Blue
-COLOR_SUCCESS = (0, 255, 0)  # Green
-COLOR_FAILED = (255, 0, 0)  # Red
-COLOR_UNKNOWN = (128, 128, 128)  # Gray
-
-def update_blinkt(statuses):
+def update_blinkt(colours: list[tuple[int, int, int]]):
+    colours = colours[:NUM_PIXELS]
     clear()
-    for i, status in enumerate(statuses):
-        r, g, b = status_to_color(status)
-        set_pixel(i, r, g, b)
+    for i, status in enumerate(colours):
+        set_pixel(i, *status)
     show()
 
