@@ -5,6 +5,6 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
-    "blinkt>=0.1.2",
+    "blinkt>=0.1.2; platform_system == 'Linux'",
     "requests>=2.32.5",
 ]

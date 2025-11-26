@@ -108,12 +108,12 @@ name = "vc2-monitor"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
-    { name = "blinkt" },
+    { name = "blinkt", marker = "sys_platform == 'linux'" },
     { name = "requests" },
 ]
 
 [package.metadata]
 requires-dist = [
-    { name = "blinkt", specifier = ">=0.1.2" },
+    { name = "blinkt", marker = "sys_platform == 'linux'", specifier = ">=0.1.2" },
     { name = "requests", specifier = ">=2.32.5" },
 ]
