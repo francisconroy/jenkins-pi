@@ -1,0 +1,173 @@
+{
+  "_class" : "org.jenkinsci.plugins.workflow.job.WorkflowJob",
+  "actions" : [
+    {
+
+    },
+    {
+
+    },
+    {
+
+    },
+    {
+
+    },
+    {
+
+    },
+    {
+
+    },
+    {
+
+    },
+    {
+
+    },
+    {
+      "_class" : "jenkins.scm.api.metadata.ObjectMetadataAction"
+    },
+    {
+      "_class" : "jenkins.scm.api.metadata.PrimaryInstanceMetadataAction"
+    },
+    {
+
+    },
+    {
+
+    },
+    {
+      "_class" : "org.jenkinsci.plugins.displayurlapi.actions.JobDisplayAction"
+    },
+    {
+
+    },
+    {
+
+    },
+    {
+      "_class" : "com.cloudbees.plugins.credentials.ViewCredentialsAction"
+    }
+  ],
+  "description" : null,
+  "displayName" : "main",
+  "displayNameOrNull" : null,
+  "fullDisplayName" : "Restech Github Repositories » sample_job » main",
+  "fullName" : "GitHub/sample_job/main",
+  "name" : "main",
+  "url" : "https://jenkins.org.local/job/GitHub/job/sample_job/job/main/",
+  "buildable" : true,
+  "builds" : [
+    {
+      "_class" : "org.jenkinsci.plugins.workflow.job.WorkflowRun",
+      "number" : 386,
+      "url" : "https://jenkins.org.local/job/GitHub/job/sample_job/job/main/386/"
+    },
+    {
+      "_class" : "org.jenkinsci.plugins.workflow.job.WorkflowRun",
+      "number" : 385,
+      "url" : "https://jenkins.org.local/job/GitHub/job/sample_job/job/main/385/"
+    },
+    {
+      "_class" : "org.jenkinsci.plugins.workflow.job.WorkflowRun",
+      "number" : 383,
+      "url" : "https://jenkins.org.local/job/GitHub/job/sample_job/job/main/383/"
+    },
+    {
+      "_class" : "org.jenkinsci.plugins.workflow.job.WorkflowRun",
+      "number" : 365,
+      "url" : "https://jenkins.org.local/job/GitHub/job/sample_job/job/main/365/"
+    }
+  ],
+  "color" : "yellow_anime",
+  "firstBuild" : {
+    "_class" : "org.jenkinsci.plugins.workflow.job.WorkflowRun",
+    "number" : 365,
+    "url" : "https://jenkins.org.local/job/GitHub/job/sample_job/job/main/365/"
+  },
+  "healthReport" : [
+    {
+      "description" : "Build stability: 1 out of the last 5 builds failed.",
+      "iconClassName" : "icon-health-60to79",
+      "iconUrl" : "health-60to79.png",
+      "score" : 80
+    }
+  ],
+  "keepDependencies" : false,
+  "lastBuild" : {
+    "_class" : "org.jenkinsci.plugins.workflow.job.WorkflowRun",
+    "number" : 386,
+    "url" : "https://jenkins.org.local/job/GitHub/job/sample_job/job/main/386/"
+  },
+  "lastCompletedBuild" : {
+    "_class" : "org.jenkinsci.plugins.workflow.job.WorkflowRun",
+    "number" : 383,
+    "url" : "https://jenkins.org.local/job/GitHub/job/sample_job/job/main/383/"
+  },
+  "lastFailedBuild" : null,
+  "lastStableBuild" : {
+    "_class" : "org.jenkinsci.plugins.workflow.job.WorkflowRun",
+    "number" : 365,
+    "url" : "https://jenkins.org.local/job/GitHub/job/sample_job/job/main/365/"
+  },
+  "lastSuccessfulBuild" : {
+    "_class" : "org.jenkinsci.plugins.workflow.job.WorkflowRun",
+    "number" : 383,
+    "url" : "https://jenkins.org.local/job/GitHub/job/sample_job/job/main/383/"
+  },
+  "lastUnstableBuild" : {
+    "_class" : "org.jenkinsci.plugins.workflow.job.WorkflowRun",
+    "number" : 383,
+    "url" : "https://jenkins.org.local/job/GitHub/job/sample_job/job/main/383/"
+  },
+  "lastUnsuccessfulBuild" : {
+    "_class" : "org.jenkinsci.plugins.workflow.job.WorkflowRun",
+    "number" : 383,
+    "url" : "https://jenkins.org.local/job/GitHub/job/sample_job/job/main/383/"
+  },
+  "nextBuildNumber" : 387,
+  "property" : [
+    {
+      "_class" : "org.jenkinsci.plugins.workflow.multibranch.BranchJobProperty",
+      "branch" : {
+
+      }
+    },
+    {
+      "_class" : "org.jenkinsci.plugins.workflow.job.properties.PipelineTriggersJobProperty"
+    },
+    {
+      "_class" : "hudson.model.ParametersDefinitionProperty",
+      "parameterDefinitions" : [
+        {
+          "_class" : "hudson.model.BooleanParameterDefinition",
+          "defaultParameterValue" : {
+            "_class" : "hudson.model.BooleanParameterValue",
+            "name" : "RUN_Doxygen_generation",
+            "value" : false
+          },
+          "description" : "Run doxygen on the vcb_application directory to construct the documentation archiveArtifacts",
+          "name" : "RUN_Doxygen_generation",
+          "type" : "BooleanParameterDefinition"
+        },
+        {
+          "_class" : "hudson.model.BooleanParameterDefinition",
+          "defaultParameterValue" : {
+            "_class" : "hudson.model.BooleanParameterValue",
+            "name" : "RUN_OnHardware_TESTS",
+            "value" : false
+          },
+          "description" : "Run Automated \"On Hardware\" Tests? (Note: This will take a long time and requires the VC2 Test Rack to be available)",
+          "name" : "RUN_OnHardware_TESTS",
+          "type" : "BooleanParameterDefinition"
+        }
+      ]
+    }
+  ],
+  "concurrentBuild" : true,
+  "disabled" : false,
+  "inQueue" : false,
+  "queueItem" : null,
+  "resumeBlocked" : false
+}
